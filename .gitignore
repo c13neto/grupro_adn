@@ -1,2 +1,32 @@
-
+# Binários e executáveis compilados
 *.out
+*.exe
+*.app
+*.o
+*.obj
+*.so
+*.dylib
+*.dll
+a.out
+
+# Diretórios de build e saída
+build/
+bin/
+out/
+output/
+
+# Arquivos de debug
+*.dSYM/
+*.pdb
+*.ilk
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
