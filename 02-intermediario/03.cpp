@@ -4,34 +4,86 @@
 
 typedef struct
 {
-    std::string nome;
-    int idade;
-    std::string habilidade;
+    std::string
+        nome,
+        habilidade;
+    int
+        idade;
+    bool
+        aceitacao = false;
+
 } bruxo_hogwarts;
 
 int main()
 {
-    std::vector<bruxo_hogwarts> alunos;
-    std::pair<int, int> quantidade_selecionados, idade_min_max;
-    std::cin >> quantidade_selecionados.first;
+    std::vector<bruxo_hogwarts>
+        alunos;
+
+    std::pair<int, int>
+        quantidade_selecionados,
+        idade_min_max;
+
+    std::pair<std::string, int>
+        habilidadeDesejada_quantidadeSelecionados;
+
+    std::cin >>
+        quantidade_selecionados.first;
+
     alunos.resize(quantidade_selecionados.first);
-    std::string habilidade_desejada;
-    int selecionados = 0;
+    habilidadeDesejada_quantidadeSelecionados.second = 0;
+
     for (int i = 0; i < quantidade_selecionados.first; i++)
     {
-        std::cin >> alunos[i].nome, alunos[i].idade, alunos[i].habilidade;
+        std::cin >>
+            alunos[i].nome >>
+            alunos[i].idade >>
+            alunos[i].habilidade;
     }
-    std::cin >> quantidade_selecionados.second;
-    std::cin >> idade_min_max.first, idade_min_max.second;
-    std::cin >> habilidade_desejada;
+
+    std::cin >>
+        quantidade_selecionados.second >>
+        idade_min_max.first >>
+        idade_min_max.second >>
+        habilidadeDesejada_quantidadeSelecionados.first;
+
     for (int i = 0; i < quantidade_selecionados.first; i++)
     {
-        if (selecionados <= quantidade_selecionados.second && habilidade_desejada == alunos[i].habilidade && alunos[i].idade >= idade_min_max.first && alunos[i].idade <= idade_min_max.second)
+        if (alunos[i].habilidade == habilidadeDesejada_quantidadeSelecionados.first &&
+            alunos[i].idade <= idade_min_max.second &&
+            habilidadeDesejada_quantidadeSelecionados.second < quantidade_selecionados.second)
         {
-            std::cout << alunos[i].nome;
-            selecionados++;
+            alunos[i].aceitacao = true;
+            habilidadeDesejada_quantidadeSelecionados.second++;
         }
     }
-    std::cout << "Total de selecionados: " << selecionados << "\n";
+
+    if (habilidadeDesejada_quantidadeSelecionados.second < quantidade_selecionados.second)
+    {
+        for (int idade = idade_min_max.first; idade <= idade_min_max.second; idade++)
+        {
+            for (int i = 0; i < quantidade_selecionados.first; i++)
+            {
+                if (alunos[i].idade == idade &&
+                    habilidadeDesejada_quantidadeSelecionados.second < quantidade_selecionados.second &&
+                    !alunos[i].aceitacao)
+                {
+                    alunos[i].aceitacao = true;
+                    habilidadeDesejada_quantidadeSelecionados.second++;
+                }
+            }
+        }
+    }
+    for (int i = 0; i < quantidade_selecionados.first; i++)
+    {
+        if (alunos[i].aceitacao)
+        {
+            std::cout << alunos[i].nome
+                      << "\n";
+        }
+    }
+    std::cout << "Total de selecionados: "
+              << habilidadeDesejada_quantidadeSelecionados.second
+              << "\n";
+
     return 0;
 }
