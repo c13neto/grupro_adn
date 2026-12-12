@@ -1,0 +1,6 @@
+4
+Kage-Bunshin-01 120
+Kage-Bunshin-02 95
+Kage-Bunshin-03 110
+Kage-Bunshin-04 80
+500

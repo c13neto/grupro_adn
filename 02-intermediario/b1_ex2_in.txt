@@ -1,0 +1,4 @@
+3
+ABCDE 3 3
+BCDEF 2 0
+ABCDF 3 2

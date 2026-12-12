@@ -1,0 +1,7 @@
+5
+Rasen-02 150
+Rasen-03 180
+Rasen-04 90
+Rasen-01 200
+Rasen-05 170
+550

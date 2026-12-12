@@ -1,0 +1,10 @@
+2
+5
+PokeBall 10
+Potion 10
+Revive 5
+FullHeal 3
+Ether 2
+2
+PokeBall -10
+PokeBall 20

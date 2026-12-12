@@ -1,0 +1,8 @@
+6
+Thorin 60
+Balin 55
+Dwalin 59
+Fili 68
+Kili 53
+Dori 60
+250

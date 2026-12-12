@@ -1,0 +1,4 @@
+1
+2
+Potion 10
+PokeBall 99

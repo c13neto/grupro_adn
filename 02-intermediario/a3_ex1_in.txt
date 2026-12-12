@@ -1,0 +1,7 @@
+5
+Harry 11 defesa
+Hermione 11 magia
+Draco 11 pocoes
+Dudley 12 magia
+Luna 9 defesa
+4 11 12 defesa

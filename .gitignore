@@ -30,3 +30,12 @@ output/
 # Sistema operacional
 .DS_Store
 Thumbs.db
+
+# Enunciados locais e downloader do JUDE (contem .env e .venv)
+pdfs/
+*.pdf
+Jude-PDF-Downloader/
+
+# Temporarios do script de teste (testar.sh) e revisao local SARIF
+tmp_*
+review.sarif

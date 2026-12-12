@@ -1,0 +1,5 @@
+3
+Ron 11 magia
+Neville 10 herbologia
+Luna 9 defesa
+2 11 11 magia
