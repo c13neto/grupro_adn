@@ -9,14 +9,50 @@
 #include <algorithm>
 #include <string>
 #include <cmath>
+#include <iomanip>
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int p, c;
+    double d, t;
+    string estado;
 
-    // Implemente sua solução aqui
+    cin >> p >> c;
+    cin.ignore();
+    getline(cin, estado);
+
+    if (!estado.empty() && estado.back() == '\r')
+    {
+        estado.pop_back();
+    }
+
+    if (estado == "Fez metade")
+    {
+        d = 3.5;
+    }
+    else
+    {
+        d = 7;
+    }
+    t = 45 - p - c - d;
+
+    if (t >= -1e-9)
+    {
+        if (t < 0)
+            t = 0.0;
+
+        cout << fixed << setprecision(1);
+        cout << "Vai desarmar!" << "\n"
+             << t << "\n";
+    }
+    else
+    {
+        cout << "Corre Felipe!" << "\n";
+    }
 
     return 0;
 }

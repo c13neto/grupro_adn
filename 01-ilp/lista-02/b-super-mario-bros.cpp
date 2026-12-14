@@ -12,11 +12,22 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int sc, mm, ck;
 
-    // Implemente sua solução aqui
+    cin >> sc >> mm >> ck;
+
+    if (sc == 30)
+    {
+        cout << "PROXIMO MUNDO" << endl;
+    }
+    else
+    {
+        cout << (30 - sc) << ' ' << (6 - mm) << ' ' << (3 - ck) << '\n';
+    }
 
     return 0;
 }

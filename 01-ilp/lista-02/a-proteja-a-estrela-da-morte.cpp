@@ -12,11 +12,23 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    unsigned int n;
 
-    // Implemente sua solução aqui
+    if (cin >> n)
+    {
+        if (n >= 50)
+        {
+            std::cout << "Ativar escudos\n";
+        }
+        else
+        {
+            std::cout << "Susse no musse\n";
+        }
+    }
 
     return 0;
 }
