@@ -12,11 +12,31 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Implemente sua solução aqui
+    char z, g, d, c;
+    cin >> z >> g >> d >> c;
+
+    if (z != d)
+    {
+        cout << "Bloqueado\n";
+    }
+    else
+    {
+        cout << "Driblado\n";
+
+        if (g == c)
+        {
+            cout << "Gol\n";
+        }
+        else
+        {
+            cout << "...e o goleiro pega\n";
+        }
+    }
 
     return 0;
 }

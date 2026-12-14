@@ -12,11 +12,24 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int a, b, c, soma;
 
-    // Implemente sua solução aqui
+    cin >> a >> b >> c;
+
+    soma = a + b + c;
+
+    if (soma > 80 || soma < 20 || a > 50 || b > 50 || c > 50)
+    {
+        cout << "Shrek vai dar o urro!" << endl;
+    }
+    else
+    {
+        cout << "Shrek ficou calmo." << endl;
+    }
 
     return 0;
 }

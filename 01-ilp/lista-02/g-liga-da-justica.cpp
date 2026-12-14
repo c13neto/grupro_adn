@@ -5,18 +5,38 @@
  * Saídas: Primeira linha: "Ao infinito e alem." ou "Vamos treinar na caverna do Superman."; segunda linha: area_tri, area_ret e area restante com 1 casa decimal.
  */
 #include <iostream>
-#include <vector>
-#include <algorithm>
+#include <iomanip>
 #include <string>
-#include <cmath>
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Implemente sua solução aqui
+    int a, b, c, d;
+    double area_tri, area_ret, sobra;
+
+    cin >> a >> b >> c >> d;
+
+    area_tri = (a * b) / 2.0;
+    area_ret = c * d;
+
+    cout << fixed << setprecision(1);
+
+    if ((a <= c && b <= d) || (a <= d && b <= c))
+    {
+        sobra = area_ret - area_tri;
+        cout << "Ao infinito e alem.\n";
+    }
+    else
+    {
+        sobra = area_ret;
+        cout << "Vamos treinar na caverna do Superman.\n";
+    }
+
+    cout << area_tri << " " << area_ret << " " << sobra << "\n";
 
     return 0;
 }

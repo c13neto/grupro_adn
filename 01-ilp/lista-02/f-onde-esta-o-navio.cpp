@@ -12,11 +12,25 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int x, y;
 
-    // Implemente sua solução aqui
+    cin >> x >> y;
+    if (x > 100 || x < 0 || y > 100 || y < 0)
+    {
+        cout << "Coordenada invalida\n";
+    }
+    else if ((x > 70 || y > 70))
+    {
+        cout << "Coordenada valida e o navio esta longe\n";
+    }
+    else
+    {
+        cout << "Coordenada valida e o navio esta perto\n";
+    }
 
     return 0;
 }
