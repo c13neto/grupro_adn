@@ -12,11 +12,28 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int a, b, c, d, e, f, luther, diego, alisson, klaus, ben, viktor, five;
 
-    // Implemente sua solução aqui
+    cin >> a >> b >> c >> d >> e >> f;
+    luther = 2 * abs(2023 - a);
+    diego = 2 * abs(2023 - b);
+    alisson = 2 * abs(2023 - c);
+    klaus = 2 * abs(2023 - d);
+    ben = 2 * abs(2023 - e);
+    viktor = 2 * abs(2023 - f);
+    five = luther + diego + alisson + klaus + ben + viktor;
+
+    cout << "Luther " << luther << endl
+         << "Diego " << diego << endl
+         << "Alisson " << alisson << endl
+         << "Klaus " << klaus << endl
+         << "Five " << five << endl
+         << "Ben " << ben << endl
+         << "Viktor " << viktor << endl;
 
     return 0;
 }

@@ -12,11 +12,15 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int t, d, v, p, pedagio;
 
-    // Implemente sua solução aqui
+    cin >> t >> d >> v >> p;
+    pedagio = t * v + (t / d) * p;
+    cout << pedagio << endl;
 
     return 0;
 }

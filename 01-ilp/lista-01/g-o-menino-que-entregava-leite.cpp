@@ -12,11 +12,16 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int x, y, r, garrafas;
 
-    // Implemente sua solução aqui
+    cin >> x >> y >> r;
 
+    garrafas = (x / (2 * r)) * (y / (2 * r));
+
+    cout << garrafas << endl;
     return 0;
 }

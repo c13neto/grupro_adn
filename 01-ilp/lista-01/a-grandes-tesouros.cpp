@@ -12,11 +12,17 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    int t1, t2, t3, t4, t5, t6, soma;
 
-    // Implemente sua solução aqui
+    cin >> t1 >> t2 >> t3 >> t4 >> t5 >> t6;
+
+    soma = t1+t2+t3+t4+t5+t6;
+
+    cout << soma << endl;
 
     return 0;
 }

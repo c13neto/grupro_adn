@@ -12,11 +12,18 @@
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
 
-    // Implemente sua solução aqui
+    int a, b, c, d, e, naves;
+
+    cin >> a >> b >> c >> d >> e;
+
+    naves = a - (b + c + d + e);
+
+    cout << naves << endl;
 
     return 0;
 }

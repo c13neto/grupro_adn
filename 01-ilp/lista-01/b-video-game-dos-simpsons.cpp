@@ -9,14 +9,22 @@
 #include <algorithm>
 #include <string>
 #include <cmath>
+#include <iomanip>
 
 using namespace std;
 
-int main() {
+int main()
+{
     ios::sync_with_stdio(false);
     cin.tie(NULL);
+    double x, y, soma;
 
-    // Implemente sua solução aqui
+    cin >> x >> y;
+
+    soma = x + y;
+
+    cout << fixed << setprecision(2);
+    cout << soma << endl;
 
     return 0;
 }
